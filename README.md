@@ -148,9 +148,9 @@ If you would like to collaborate or connect:
 
 GitHub: https://github.com/Sooryaraj-S
 
-LinkedIn: (Add your LinkedIn URL)
+LinkedIn: (https://www.linkedin.com/in/sooryaraj-s/)
 
-Email: (Add your Email)
+Email: (sooryaraj.dev@gmail.com)
 
 📄 License
 
